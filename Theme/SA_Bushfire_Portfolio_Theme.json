@@ -1,0 +1,16 @@
+{
+  "name": "SA Bushfire Portfolio",
+  "dataColors": [
+    "#E67E22",
+    "#2C3E50",
+    "#C0392B",
+    "#F39C12",
+    "#16A085",
+    "#7F8C8D",
+    "#D35400",
+    "#34495E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2C3E50",
+  "tableAccent": "#E67E22"
+}
